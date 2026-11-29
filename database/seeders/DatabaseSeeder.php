@@ -250,5 +250,7 @@ Staff: studio and delivery updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
